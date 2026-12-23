@@ -1,0 +1,6 @@
+{
+  "name": "HibiLente — Tradutor de Tela para Visual Novels",
+  "description": "Tradutor de tela em tempo real com sobreposição ajustável e janela flutuante para visual novels como SubaHibi, instalável em todas as plataformas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
